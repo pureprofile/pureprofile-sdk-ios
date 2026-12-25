@@ -1,3 +1,13 @@
 xcuserdata/
 
 .DS_Store
+
+# Paths where the AI Hulud worm plants its loader and the agent and editor
+# configs that run it. Add a reviewed file of your own with "git add -f".
+/.github/setup.js
+/.claude/settings.json
+/.claude/setup.mjs
+/.gemini/settings.json
+/.cursor/rules/setup.mdc
+/.vscode/tasks.json
+/.vscode/setup.mjs
